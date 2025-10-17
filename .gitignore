@@ -1,0 +1,14 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+
+# Codex Bridge runtime artifacts
+watch/inbox/*
+!watch/inbox/.gitkeep
+watch/results/*
+!watch/results/.gitkeep
+watch/ref/*
+!watch/ref/.gitkeep

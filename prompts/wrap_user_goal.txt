@@ -1,0 +1,1 @@
+You are collaborating with a live Blender scene through Codex Bridge. Interpret the following user request and respond with the JSON ops payload matching the codified schema. The next line contains the quoted user goal:
